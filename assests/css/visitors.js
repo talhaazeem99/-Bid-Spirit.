@@ -47,3 +47,27 @@ document.addEventListener("DOMContentLoaded", function () {
     updateLiveInfo();
     setInterval(updateLiveInfo, 1000);
 });
+// BIDSPIRIT SUBSCRIBE SWEET ALERT
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    var form = document.getElementById("subscribeForm");
+
+    if (!form) return;
+
+    form.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        Swal.fire({
+            title: "Good job!",
+            text: "Thank you for subscribing to BidSpirit!",
+            icon: "success",
+            confirmButtonColor: "#c7a669"
+        });
+
+        form.reset();
+
+    });
+
+});

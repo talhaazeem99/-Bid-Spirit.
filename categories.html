@@ -243,19 +243,21 @@
           exclusive collections and upcoming events.
         </p>
 
-        <form class="d-flex flex-column gap-2" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
-          <input
-            class="form-control"
-            type="email"
-            placeholder="Enter Your Email"
-            aria-label="Email"
-            required
-          >
+       <form class="d-flex flex-column gap-2" id="subscribeForm">
 
-          <button class="footer-btn" type="submit">
-            Subscribe
-          </button>
-        </form>
+    <input
+        class="form-control"
+        type="email"
+        placeholder="Enter Your Email"
+        aria-label="Email"
+        required
+    >
+
+    <button class="footer-btn" type="submit">
+        Subscribe
+    </button>
+
+</form>
       </div>
 
       <!-- QUICK LINKS -->
@@ -429,5 +431,6 @@
     <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="assests/css/visitors.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </body>
 </html>
