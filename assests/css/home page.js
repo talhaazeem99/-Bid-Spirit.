@@ -15,23 +15,3 @@ document.getElementById("welcomeForm").addEventListener("submit", function(event
 
 });
 
-
-// BIDSPIRIT VISITOR COUNTER
-
-// document.addEventListener("DOMContentLoaded", function () {
-
-//     var counter = document.getElementById("visitorCount");
-
-//     if (!counter) {
-//         return;
-//     }
-
-//     var visitors = Number(localStorage.getItem("bidSpiritVisitors")) || 0;
-
-//     visitors++;
-
-//     localStorage.setItem("bidSpiritVisitors", visitors);
-
-//     counter.textContent = visitors;
-
-// });
