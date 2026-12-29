@@ -205,6 +205,49 @@
             }
 
         }
+        /* Contact Banner - Final Responsive CSS */
+
+.contact-banner {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.contact-title {
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+
+@media (max-width: 768px) {
+
+    .contact-banner {
+        padding: 60px 20px !important;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .contact-banner > div {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .contact-title {
+        font-size: clamp(36px, 10vw, 60px) !important;
+        line-height: 1.15;
+        margin: 20px 0;
+        overflow-wrap: anywhere;
+    }
+
+    .contact-banner p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .contact-banner .eyebrow {
+        font-size: 13px;
+        letter-spacing: 3px;
+    }
+}
          /* feedback-banner*/
         .feedback-banner {
            
