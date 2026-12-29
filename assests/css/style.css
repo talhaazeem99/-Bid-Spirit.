@@ -1213,3 +1213,67 @@ a.footer-link:hover {
         letter-spacing: 3px;
     }
 }
+@media (max-width: 576px) {
+
+    .hero {
+        width: 100%;
+        overflow: hidden;
+        padding: 30px 15px;
+        box-sizing: border-box;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    #welcomeForm {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    #welcomeForm input {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    #welcomeForm button {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
+@media (max-width: 576px) {
+
+    .popular-heading {
+        width: 100%;
+        padding: 0 15px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .popular-heading span,
+    .popular-heading h2 {
+        margin-left: 0 !important;
+    }
+
+    .page-btn {
+        display: inline-block;
+        max-width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        white-space: normal;
+    }
+
+}
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
