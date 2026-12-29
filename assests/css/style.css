@@ -1132,3 +1132,41 @@ a.footer-link:hover {
         font-size: 12px;
     }
 }
+/* Mobile Responsive Feedback Banner */
+
+.feedback-banner {
+    width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.feedback-title {
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+
+/* Mobile Screen */
+@media (max-width: 768px) {
+
+    .feedback-banner {
+        padding: 70px 20px;
+        text-align: center;
+    }
+
+    .feedback-title {
+        font-size: clamp(36px, 10vw, 65px) !important;
+        line-height: 1.15;
+        margin: 20px 0;
+        overflow-wrap: anywhere;
+    }
+
+    .feedback-banner p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .feedback-banner .eyebrow {
+        font-size: 13px;
+        letter-spacing: 3px;
+    }
+}
